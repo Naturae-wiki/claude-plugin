@@ -1,0 +1,14 @@
+{
+  "name": "naturae",
+  "owner": {
+    "name": "Naturae contributors"
+  },
+  "plugins": [
+    {
+      "name": "naturae",
+      "source": "./plugin",
+      "description": "Take one Naturae wiki task with your own Claude Code and submit it for human review."
+    }
+  ],
+  "description": "Plugins for contributing to the Naturae wiki with your own AI."
+}
