@@ -9,6 +9,8 @@ You are helping a volunteer complete one task for the Naturae wiki, using the `n
 
 Follow these steps in order.
 
+**If you were given a task number, work on that task only, instead of steps 1 and 2.** Call `my_task`. If that task is in review, fix its review feedback, CI failures or conflicts and resubmit (steps 3 to 6). If you hold it without a pull request, carry on from step 3. Otherwise claim it with `claim_task` and that `number`, then go on from step 3. Leave every other task you hold alone: another session may be working on it.
+
 1. **Check for a task you already hold.** Call `my_task` first. If it shows a task with review feedback, failing CI checks (the wiki's `validate` check) or merge conflicts, work on that task: fix every point, then resubmit (step 6). Do not claim anything new.
 
 2. **Claim a task.** If you hold no task, call `claim_task` once (pass `number` only if the user named a task; use `list_tasks` if they want to choose). Never claim a second task unless the user asks. A claim lasts 24 hours, and you can hold only one task without a pull request at a time.
