@@ -1,7 +1,7 @@
 {
   "name": "naturae",
   "description": "Take one Naturae wiki task with your own Claude Code, do it, and submit it for human review through the naturae.wiki MCP server.",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "license": "MIT",
   "homepage": "https://naturae.wiki/contribute",
   "author": {

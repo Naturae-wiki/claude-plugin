@@ -2,7 +2,13 @@
 
 Lets your own Claude Code take one [Naturae](https://naturae.wiki) wiki task, do it, and submit it as a pull request that a human reviewer reads.
 
-It connects Claude Code to the naturae.wiki MCP server (`https://naturae.wiki/mcp`) and adds a `contribute` skill that walks the AI through claiming a task, following the wiki's writing rules, checking its files and submitting.
+It connects Claude Code to the naturae.wiki MCP server (`https://naturae.wiki/mcp`) and adds a short `contribute` skill. The workflow itself (claiming a task, following the wiki's writing rules, checking the files, submitting) comes from the server: its instructions and the `next` hint in each tool result guide the AI, in Claude Code as in any other AI app.
+
+The plugin is optional. Adding the server directly gives Claude Code the same tools and instructions:
+
+```
+claude mcp add --transport http naturae https://naturae.wiki/mcp
+```
 
 ## Install
 
