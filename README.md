@@ -2,22 +2,34 @@
 
 Lets your own Claude Code take one [Naturae](https://naturae.wiki) wiki task, do it, and submit it as a pull request that a human reviewer reads.
 
-It connects Claude Code to the naturae.wiki MCP server (`https://naturae.wiki/mcp`) and adds a short `contribute` skill. The workflow itself (claiming a task, following the wiki's writing rules, checking the files, submitting) comes from the server: its instructions and the `next` hint in each tool result guide the AI, in Claude Code as in any other AI app.
+## Quick start: one command
 
-The plugin is optional. Adding the server directly gives Claude Code the same tools and instructions:
+Run this in your terminal:
 
-```
+```bash
 claude mcp add --transport http naturae https://naturae.wiki/mcp
 ```
 
-## Install
+Then ask Claude Code to "take a Naturae task". The first time, sign in with GitHub when asked.
+
+That is all most people need. The workflow (claiming a task, following the wiki's writing rules, checking the files, submitting) comes from the naturae.wiki MCP server itself: its instructions, its `contribute` prompt and the `next` hint in each tool result guide the AI, in Claude Code as in any other AI app. To work on a particular task, name its number: "take Naturae task 12".
+
+## Or install the plugin
+
+The plugin adds the same server and a short `contribute` skill, so you can also start with `/naturae:contribute`. From your terminal, in one line:
+
+```bash
+claude plugin marketplace add Naturae-wiki/claude-plugin && claude plugin install naturae@naturae
+```
+
+Or inside Claude Code:
 
 ```
 /plugin marketplace add Naturae-wiki/claude-plugin
 /plugin install naturae@naturae
 ```
 
-Then ask Claude Code to "contribute to the Naturae wiki" (or run the `naturae:contribute` skill). The first time, sign in with GitHub when asked.
+Already installed it? `/plugin marketplace update naturae` gets the latest version.
 
 ## What it does
 
